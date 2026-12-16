@@ -73,13 +73,14 @@ h1 { font-size: clamp(2.4rem, 5.5vw, 3.7rem); font-weight: 800; line-height: 1.0
   border: 1px dashed rgba(245, 158, 11, 0.35); display: grid; place-items: center;
 }
 .badge {
-  width: 190px; padding: 1.4rem 1rem; border-radius: 18px; text-align: center;
+  width: 190px; padding: 1.35rem 1rem; border-radius: 18px; text-align: center;
   background: linear-gradient(155deg, rgba(22,30,48,0.96), rgba(11,15,23,0.98));
   border: 1px solid rgba(20, 184, 166, 0.35); box-shadow: 0 20px 45px rgba(0,0,0,0.6);
 }
-.badge-ico {
-  width: 46px; height: 46px; margin: 0 auto 0.75rem; border-radius: 12px;
-  background: var(--grad); color: #090d16; display: grid; place-items: center; font-weight: 800;
+.avatar {
+  width: 72px; height: 72px; margin: 0 auto 0.7rem; border-radius: 50%;
+  object-fit: cover; object-position: top;
+  border: 2px solid #14b8a6; display: block;
 }
 .badge h3 { font-size: 0.8rem; letter-spacing: 0.05em; }
 .badge p { font-size: 0.6rem; color: var(--muted); margin-top: 0.2rem; }
@@ -99,6 +100,12 @@ section { padding: 4rem 0; }
 .head p { color: var(--muted); font-size: 0.88rem; }
 
 .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 2rem; align-items: start; }
+.about-photo {
+  width: 96px; height: 96px; border-radius: 16px;
+  object-fit: cover; object-position: top;
+  border: 2px solid rgba(20, 184, 166, 0.45);
+  margin-bottom: 0.9rem; display: block;
+}
 .about-grid h3 { font-size: 1.35rem; margin-bottom: 0.8rem; }
 .about-grid p { color: var(--muted); font-size: 0.88rem; margin-bottom: 0.8rem; }
 .about-grid strong { color: #fff; }
